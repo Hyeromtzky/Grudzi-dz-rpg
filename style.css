@@ -1,0 +1,8 @@
+body { font-family: Arial; background: #222; color: #fff; text-align: center; }
+button { margin: 5px; padding: 10px 20px; font-size: 16px; cursor: pointer; }
+.player, .enemy { width: 100px; height: 100px; margin: 10px auto; background: #555; }
+.enemy { background: red; transition: transform 0.3s; }
+.enemy.hit { transform: translateX(-10px); }
+.player { background: green; transition: transform 0.3s; }
+.player.attack { transform: translateX(10px); }
+#log { margin-top: 10px; max-height: 200px; overflow-y: auto; }
